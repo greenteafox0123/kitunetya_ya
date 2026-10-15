@@ -883,8 +883,8 @@ a.bigcard .text p {
 
 #viewer .sheet {
     display: flex;
-    /* PCは右ページから読み、左ページをクリックすると次へ進む */
-    flex-direction: row-reverse;
+    /* PCは左ページから読み、右ページをクリックすると次へ進む */
+    flex-direction: row;
     align-items: flex-start;
     justify-content: center;
     max-width: 1080px;
